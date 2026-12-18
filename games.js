@@ -154,4 +154,13 @@ const games = [
   image: "assets/PPA 肌膚升級之旅截圖-3.png"
 },
 
+{
+  name: "霓虹方塊戰｜NEON BLOCK BATTLE",
+  category: "action",
+  description: " 致敬 Battle！體驗俄羅斯方塊的經典樂趣！也可與好友一同對戰競技！",
+  url: "https://neon-block-battle.onrender.com/",
+  image: "assets/NEON-BLOCK-BATTLE.png"
+},
+
+
 ];
