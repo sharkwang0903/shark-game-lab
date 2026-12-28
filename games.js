@@ -133,7 +133,7 @@ const games = [
 {
   name: "藍點倉庫 · BLUE DOT WAREHOUSE",
   category: "logic",
-  description: "八個房間。挑戰思考的深度。",
+  description: "數個房間。挑戰思考的深度。",
   url: "https://sharkwang0903.github.io/BLUE-DOT-WAREHOUSE/",
   image: "assets/BLUE-DOT.png"
 },
@@ -162,5 +162,12 @@ const games = [
   image: "assets/NEON-BLOCK-BATTLE.png"
 },
 
+{
+  name: "《冬至製圓所》",
+  category: "logic",
+  description: "從親手煮湯圓開始，逐步升級設備、解鎖不同口味、配置機械手臂，打造屬於自己的全自動湯圓工坊。",
+  url: "https://sharkwang0903.github.io/winter-solstice-workshop/",
+  image: "assets/.png"
+},
 
 ];
