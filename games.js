@@ -167,7 +167,7 @@ const games = [
   category: "logic",
   description: "從親手煮湯圓開始，逐步升級設備、解鎖不同口味、配置機械手臂，打造屬於自己的全自動湯圓工坊。",
   url: "https://sharkwang0903.github.io/winter-solstice-workshop/",
-  image: "assets/.png"
+  image: "assets/tangyuan.png"
 },
 
 ];
